@@ -6,8 +6,8 @@
 **HireGuard helps job seekers spot suspicious requests and changing terms in a job offer.** Compare a recruiter’s message with the offer letter, trace each warning to the original wording, and see whether another offer uses the same payment address. Your case history stays on your machine.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/home-dark.png">
-  <img src="docs/images/home-light.png" width="100%" alt="HireGuard highlights a refundable laptop deposit in a synthetic job offer and suggests checking the employer’s equipment policy.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/home-dark.png">
+  <img src="assets/screenshots/home-light.png" width="100%" alt="HireGuard highlights a refundable laptop deposit in a synthetic job offer and suggests checking the employer’s equipment policy.">
 </picture>
 
 ## Quick start
@@ -53,8 +53,8 @@ Both runs score **93/100** with the current rules. The deposit already sets the 
 <summary>See the actual result with both sources</summary>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/images/demo-dark.png">
-  <img src="docs/images/demo-light.png" width="100%" alt="Synthetic demo showing the two salary figures, payment request, deadline, source conflicts and a recommendation to pause payment and verify with the employer.">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/screenshots/demo-dark.png">
+  <img src="assets/screenshots/demo-light.png" width="100%" alt="Synthetic demo showing the two salary figures, payment request, deadline, source conflicts and a recommendation to pause payment and verify with the employer.">
 </picture>
 
 </details>
@@ -113,9 +113,9 @@ The [EMSCAD mirror](https://www.kaggle.com/datasets/shivamb/real-or-fake-fake-jo
 
 The classifier alone reached **92.67% precision, 81.29% recall and 86.60% F1**. The rules added five false alarms on this holdout. Related employers or templates may occur in both splits.
 
-**Short messages are harder.** On a separate sample of 330 real-origin job and task scam messages from Scam Shield, the earlier 0.4 rules with the same classifier flagged only **31 of 330** at 50. The sample contained no genuine messages, so it cannot measure false alarms. The [experimental recruiter classifier](docs/MESSAGE_MODEL.md) is separate from the live app.
+**Short messages are harder.** On a separate sample of 330 real-origin job and task scam messages from Scam Shield, the earlier 0.4 rules with the same classifier flagged only **31 of 330** at 50. The sample contained no genuine messages, so it cannot measure false alarms. The [experimental recruiter classifier](ml/train_messages.py) is separate from the live app.
 
-[Holdout methodology and reproduction](docs/ML_RESULTS.md) · [External message study](docs/RECRUITMENT_EVALUATION.md) · [Local model dashboard](http://localhost:3000/analytics)
+[Classifier metrics](ml/artifacts/metrics.json) · [Combined results](ml/artifacts/policy.json) · [External results](ml/recruitment_results.json) · [Local model dashboard](http://localhost:3000/analytics)
 
 ## Privacy and limits
 
@@ -123,7 +123,7 @@ The classifier alone reached **92.67% precision, 81.29% recall and 86.60% F1**. 
 - **Remove sensitive details before import.** Workspace drafts use tab storage by default. Disabling retention clears the draft copy. Saving or running a case writes evidence to SQLite. Markdown and print/PDF exports include the original evidence.
 - **Network checks are optional.** Website previews contact the requested host. DNS verification sends domain names to a resolver. Neither establishes who controls a recruitment message.
 
-Read the [security boundaries](docs/SECURITY.md) before working with real evidence.
+Keep exports private and verify requests through an independently sourced employer contact.
 
 ## Development
 
@@ -170,4 +170,4 @@ The [CI workflow](.github/workflows/ci.yml) runs these checks without a training
 
 </details>
 
-[Architecture](docs/ARCHITECTURE.md) · [API contracts](docs/API.md) · [Three-minute walkthrough](docs/DEMO.md) · [Product scope](docs/PRD.md) · [Roadmap](docs/ROADMAP.md)
+[API schemas](http://localhost:8000/docs) · [Demo guide](demo/README.md) · [Training](ml/README.md) · [Test cases](test/README.md)

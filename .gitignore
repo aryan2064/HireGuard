@@ -51,3 +51,7 @@ ml/datasets/*
 *.pt
 *.onnx
 /.release-check/
+
+/docs/
+AGENTS.md
+AGENT.md
