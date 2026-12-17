@@ -1,0 +1,41 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      HIREGUARD_ALLOWED_ORIGINS: http://localhost:3000,http://127.0.0.1:3000
+      HIREGUARD_DOCKER_PROXY: "1"
+      OMP_NUM_THREADS: "2"
+      OPENBLAS_NUM_THREADS: "2"
+      TOKENIZERS_PARALLELISM: "false"
+      DATABASE_URL: sqlite:////app/data/hireguard.db
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python",
+          "-c",
+          "import urllib.request,json; assert json.load(urllib.request.urlopen('http://127.0.0.1:8000/api/health',timeout=3))['database']=='ready'",
+        ]
+      interval: 20s
+      timeout: 5s
+      start_period: 12s
+      retries: 3
+    security_opt:
+      - no-new-privileges:true
+    volumes:
+      - hireguard-data:/app/data
+  frontend:
+    build: ./frontend
+    ports:
+      - "127.0.0.1:3000:3000"
+    security_opt:
+      - no-new-privileges:true
+    depends_on:
+      backend:
+        condition: service_healthy
+volumes:
+  hireguard-data:

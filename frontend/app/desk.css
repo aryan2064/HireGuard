@@ -1,0 +1,583 @@
+.desk {
+  min-height: calc(100vh - 78px);
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+.desk main {
+  padding-block: 36px 72px;
+}
+
+.desk a,
+.desk button,
+.desk h2,
+.desk .row,
+.desk .actions,
+.desk .attach {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.desk a {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--blue);
+}
+.desk .kicker {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--accent-2);
+}
+.desk h1 {
+  font-size: clamp(32px, 4vw, 46px);
+  letter-spacing: -0.04em;
+  word-spacing: 0.04em;
+  margin: 8px 0;
+  line-height: 1.15;
+}
+.desk p {
+  margin: 6px 0 14px;
+}
+.desk h2 {
+  margin: 0 0 18px;
+  font-size: 20px;
+}
+.desk h2 svg {
+  color: var(--accent-2);
+  width: 21px;
+}
+.desk h3 {
+  margin: 0;
+  font-size: 17px;
+}
+.desk small {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 5px;
+}
+.desk .split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.8fr) minmax(320px, 1fr);
+  gap: 36px;
+  margin-top: 24px;
+  align-items: start;
+}
+.desk .sheet,
+.desk .verdict {
+  background: var(--surface);
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  padding: 28px;
+  margin-bottom: 24px;
+}
+.desk fieldset {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+.desk label {
+  color: var(--ink);
+  font-size: 14px;
+  margin: 14px 0 7px;
+}
+.desk fieldset > label:first-child {
+  margin-top: 0;
+}
+.desk input,
+.desk textarea,
+.desk select {
+  background: var(--surface);
+  border-color: var(--field);
+  color: var(--ink);
+  padding: 13px;
+}
+.desk :focus-visible,
+.desk .attach:focus-within {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+}
+.desk summary {
+  cursor: pointer;
+  padding: 14px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--accent-2);
+}
+.desk summary svg {
+  vertical-align: middle;
+}
+.desk details {
+  border-top: 1px solid var(--line);
+}
+.desk form details {
+  border: none;
+}
+.desk .attach {
+  padding: 18px 14px;
+  border: 1px dashed var(--accent);
+  border-radius: 10px;
+  background: var(--surface-2);
+  position: relative;
+  flex-wrap: wrap;
+  margin: 4px 0;
+  cursor: pointer;
+}
+.desk .attach small {
+  margin: 0 0 0 auto;
+  font-weight: 400;
+}
+.desk .attach input {
+  position: absolute;
+  inset: 0;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+.desk button {
+  background: var(--accent);
+  color: var(--bg);
+  margin: 0;
+  justify-content: center;
+}
+.desk button svg {
+  color: currentColor;
+}
+.desk button.plain {
+  color: var(--ink);
+  background: transparent;
+}
+.desk .actions {
+  margin-top: 16px;
+  flex-wrap: wrap;
+}
+.desk [role="alert"] {
+  color: var(--alert);
+}
+.desk .history {
+  max-height: 445px;
+  overflow: auto;
+}
+.desk .history a,
+.desk .blank {
+  background: var(--surface);
+  padding: 17px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  margin-bottom: 9px;
+  color: var(--ink);
+  justify-content: space-between;
+}
+.desk .history a:hover {
+  border-color: var(--accent-2);
+  text-decoration: none;
+}
+.desk .history svg {
+  flex: none;
+}
+.desk .blank {
+  text-align: center;
+  color: var(--muted);
+  padding: 32px;
+}
+.desk .tip {
+  padding: 20px;
+  margin-top: 22px;
+  border-radius: 12px;
+  background: var(--surface-2);
+  color: var(--accent-2);
+}
+.desk .tip p {
+  margin-bottom: 0;
+  font-size: 14px;
+  color: var(--muted);
+}
+.desk .row {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.desk main > .row {
+  margin-bottom: 30px;
+}
+.desk .verdict {
+  display: grid;
+  grid-template-columns: auto 1fr 25%;
+  align-items: center;
+  gap: 26px;
+  margin-top: 26px;
+  border-left: 5px solid var(--line);
+}
+.desk .verdict h2 {
+  font-size: 28px;
+  margin: 4px 0;
+}
+.desk .verdict .kicker {
+  color: var(--muted);
+}
+.desk .verdict p {
+  margin: 0;
+  font-size: 14px;
+}
+.desk .gauge,
+.desk .gauge div {
+  display: grid;
+  place-content: center;
+  text-align: center;
+  border-radius: 50%;
+  width: 136px;
+  height: 136px;
+}
+.desk .gauge div {
+  background: var(--surface);
+  width: 114px;
+  height: 114px;
+}
+.desk .gauge b {
+  font-size: 32px;
+  letter-spacing: -2px;
+}
+.desk .coverage {
+  border-left: 1px solid var(--line);
+  padding-left: 24px;
+}
+.desk .signal,
+.desk .divider {
+  border-top: 1px solid var(--line);
+  padding: 20px 0;
+}
+.desk .signal:last-child {
+  padding-bottom: 0;
+}
+.desk .signal h3:first-letter,
+.desk .signal b:first-letter {
+  text-transform: capitalize;
+}
+.desk .signal span {
+  font-size: 12px;
+  padding: 4px 10px;
+  border-radius: 6px;
+  color: var(--warn);
+  background: var(--surface-2);
+  font-weight: 650;
+  text-transform: capitalize;
+}
+.desk .signal span.high {
+  background: var(--alert-bg);
+  color: var(--alert);
+}
+.desk blockquote,
+.desk .raw {
+  margin: 14px 0;
+  background: var(--bg);
+  padding: 14px;
+  border-left: 3px solid var(--accent);
+  white-space: pre-wrap;
+  line-height: 1.6;
+}
+.desk progress {
+  width: 100%;
+  height: 8px;
+  accent-color: var(--accent-2);
+}
+@media (max-width: 850px) {
+  .desk main {
+    padding-inline: 0;
+  }
+  .desk .split,
+  .desk .verdict {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+  .desk .sheet,
+  .desk .verdict {
+    padding: 19px;
+  }
+  .desk .coverage {
+    padding: 0;
+    border: none;
+  }
+  .desk .gauge {
+    margin: auto;
+  }
+  .desk .actions button {
+    width: 100%;
+  }
+}
+.intake .modes,
+.caseTabs {
+  display: flex;
+  gap: 5px;
+  background: var(--surface-2);
+  padding: 5px;
+  border-radius: 12px;
+  margin: 0 0 18px;
+  flex-wrap: wrap;
+}
+.intake .modes button,
+.caseTabs button {
+  margin: 0;
+  background: transparent;
+  color: var(--muted);
+  padding: 10px;
+  flex: auto;
+  gap: 6px;
+  font-size: 13px;
+}
+.intake .modes button[aria-pressed="true"],
+.caseTabs button[aria-pressed="true"] {
+  background: var(--surface);
+  color: var(--accent);
+  box-shadow: 0 1px 5px #4a0e1e16;
+}
+.intake button.plain {
+  margin: 8px 0;
+  padding: 10px 4px;
+}
+.intake h3,
+.intake .part {
+  margin-top: 20px;
+}
+.intake .part {
+  border-top: 1px solid var(--line);
+}
+.intake .part label {
+  margin: 0;
+  min-width: 0;
+  flex: 1;
+}
+.intake .part select {
+  margin-bottom: 10px;
+}
+.intake .attach {
+  justify-content: center;
+  text-align: center;
+  padding: 28px 12px;
+}
+.intake .attach small {
+  width: 100%;
+}
+.desk .sheet,
+.desk aside,
+.desk .split > div {
+  min-width: 0;
+}
+.desk .raw {
+  max-height: 480px;
+  overflow: auto;
+}
+.desk .raw mark {
+  background: var(--mark);
+  color: var(--marked-ink, #4a0e1e);
+}
+html[data-theme="dark"] .desk .intake :is(textarea, input, select) {
+  background: var(--bg);
+}
+.desk .signal .plain {
+  margin: 6px 0;
+  padding: 8px 0;
+  color: var(--accent);
+}
+.desk .step {
+  margin: 14px 0;
+  line-height: 1.55;
+  color: var(--ink);
+}
+.desk .caseTabs {
+  margin-top: 0;
+}
+.desk .inspect {
+  min-width: 0;
+}
+.desk .signal:target {
+  outline: 2px solid var(--accent);
+}
+.desk .verdict.stale {
+  display: block;
+  border-left-color: var(--warn);
+}
+@media (max-width: 480px) {
+  .desk .sheet {
+    padding: 15px;
+  }
+  .intake .modes button {
+    padding: 9px 5px;
+  }
+  .desk .modes svg {
+    display: none;
+  }
+}
+.intake .running {
+  border-radius: 10px;
+  padding: 12px 14px;
+  background: var(--surface-2);
+  margin: 14px 0;
+}
+.intake .running progress {
+  display: block;
+  margin-top: 10px;
+  width: 100%;
+  accent-color: var(--accent);
+}
+.intake .privacyChoice {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  line-height: 1.5;
+}
+.intake .privacyChoice input {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--accent);
+}
+
+.desk .workspace .tip {
+  margin: 0 0 30px;
+  padding: 24px;
+}
+.workspace .tip a {
+  margin-top: 18px;
+}
+.workspace aside h2 {
+  margin: 0 0 10px;
+}
+.workspace .row h2 {
+  margin: 0;
+}
+.workspace aside .row {
+  padding-bottom: 12px;
+}
+.desk .history a {
+  background: none;
+  border: 0;
+  border-top: 1px solid var(--line);
+  padding: 16px 0;
+  margin: 0;
+  border-radius: 0;
+}
+.desk .history a:hover {
+  color: var(--accent);
+}
+.desk .blank {
+  background: none;
+  border: dashed 1px var(--field);
+}
+.desk .blank p {
+  margin-bottom: 0;
+}
+.desk .intake {
+  padding: clamp(16px, 2.3vw, 28px);
+}
+.desk .intake textarea {
+  display: block;
+  min-height: 110px;
+}
+.intake .actions button {
+  min-height: 46px;
+  margin: 0 0 8px;
+  padding-inline: 18px;
+}
+.desk .intake .actions .plain {
+  border: 1px solid var(--field);
+}
+.desk button.plain:hover {
+  color: var(--accent);
+}
+.desk .intake .privacyChoice {
+  color: var(--muted);
+  font-size: 13px;
+}
+.desk .signal blockquote {
+  background: var(--surface-2);
+  border-color: var(--warn);
+  border-radius: 0 8px 8px 0;
+}
+.desk .step {
+  display: flex;
+  gap: 4px;
+  align-items: baseline;
+  font-weight: 550;
+}
+.step input {
+  accent-color: var(--accent);
+  flex: none;
+  width: 17px;
+  height: 17px;
+  padding: 0;
+}
+.desk aside .step:has(:checked) {
+  text-decoration: line-through;
+  color: var(--muted);
+}
+.desk .editCase > summary {
+  padding: 18px 0;
+  font-size: 16px;
+}
+.desk .signal span.low {
+  background: var(--surface-2);
+  color: var(--ink);
+}
+.desk .caseTabs button:hover,
+.intake .modes button:hover {
+  color: var(--accent);
+}
+@media (max-width: 850px) {
+  .desk .split {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .desk .verdict {
+    text-align: center;
+  }
+  .desk .verdict h2 {
+    justify-content: center;
+  }
+  .desk .gauge {
+    width: 112px;
+    height: 112px;
+  }
+  .desk .gauge div {
+    width: 94px;
+    height: 94px;
+  }
+  .desk .actions button {
+    width: auto;
+  }
+  .desk .caseTabs button {
+    padding: 10px 6px;
+  }
+}
+
+.desk main > .row:has(a[download]),
+.desk .reportTools {
+  justify-content: flex-start;
+  gap: 18px;
+  margin-bottom: 18px;
+}
+.desk .reportTools a:nth-child(3) {
+  margin-left: auto;
+}
+.desk .reportTools button {
+  padding: 9px 0;
+}
+.desk .reportTools + .kicker {
+  margin-top: 10px;
+}
+.desk .signal small {
+  font-weight: 500;
+}
+.desk .sheet h2 {
+  flex-wrap: wrap;
+}
+@media (max-width: 500px) {
+  .desk .caseTabs button {
+    flex: 1 0 29%;
+  }
+  .desk .reportTools {
+    gap: 10px 16px;
+  }
+  .desk .reportTools a:nth-child(3) {
+    margin-left: 0;
+  }
+  .desk .reportTools :is(button, a) {
+    font-size: 13px;
+  }
+}

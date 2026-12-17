@@ -1,0 +1,133 @@
+{
+  "policy": "evidence-rules-0.5",
+  "classifier": "tfidf-logistic-regression-calibrated-0.3",
+  "artifact_sha256": "c04b3ba98e415ec42c6c0adfbe6778578e5cb9e8ad7508221e2c1a18dee5483d",
+  "held_out": 3505,
+  "thresholds": [
+    {
+      "threshold": 0.25,
+      "tn": 3300,
+      "fp": 34,
+      "fn": 22,
+      "tp": 149,
+      "precision": 0.8142076502732241,
+      "recall": 0.8713450292397661
+    },
+    {
+      "threshold": 0.5,
+      "tn": 3318,
+      "fp": 16,
+      "fn": 32,
+      "tp": 139,
+      "precision": 0.896774193548387,
+      "recall": 0.8128654970760234
+    },
+    {
+      "threshold": 0.75,
+      "tn": 3326,
+      "fp": 8,
+      "fn": 48,
+      "tp": 123,
+      "precision": 0.9389312977099237,
+      "recall": 0.7192982456140351
+    }
+  ],
+  "synthetic": [
+    {
+      "case": 1,
+      "expected": "no warning",
+      "passed": true,
+      "message_ml": 8.58,
+      "message_risk": 8.58,
+      "full_risk": 6.92
+    },
+    {
+      "case": 2,
+      "expected": "payment_request",
+      "passed": true,
+      "message_ml": 12.86,
+      "message_risk": 100,
+      "full_risk": 100
+    },
+    {
+      "case": 3,
+      "expected": "identity_request",
+      "passed": true,
+      "message_ml": 2.1,
+      "message_risk": 93,
+      "full_risk": 93
+    },
+    {
+      "case": 4,
+      "expected": "cheque_forwarding",
+      "passed": true,
+      "message_ml": 38.54,
+      "message_risk": 100,
+      "full_risk": 100
+    },
+    {
+      "case": 5,
+      "expected": "payment_request",
+      "passed": true,
+      "message_ml": 7.47,
+      "message_risk": 100,
+      "full_risk": 100
+    },
+    {
+      "case": 6,
+      "expected": "no warning",
+      "passed": true,
+      "message_ml": 13.82,
+      "message_risk": 13.82,
+      "full_risk": 5.21
+    },
+    {
+      "case": 7,
+      "expected": "equipment_purchase",
+      "passed": true,
+      "message_ml": 3.11,
+      "message_risk": 76,
+      "full_risk": 76
+    },
+    {
+      "case": 8,
+      "expected": "credential_request",
+      "passed": true,
+      "message_ml": 9.86,
+      "message_risk": 100,
+      "full_risk": 100
+    },
+    {
+      "case": 9,
+      "expected": "salary",
+      "passed": true,
+      "message_ml": 11.14,
+      "message_risk": 11.14,
+      "full_risk": 25
+    },
+    {
+      "case": 10,
+      "expected": "no warning",
+      "passed": true,
+      "message_ml": 4.3,
+      "message_risk": 4.3,
+      "full_risk": 4.94
+    },
+    {
+      "case": 11,
+      "expected": "payment_request",
+      "passed": true,
+      "message_ml": 4.9,
+      "message_risk": 93,
+      "full_risk": 93
+    },
+    {
+      "case": 12,
+      "expected": "no warning",
+      "passed": true,
+      "message_ml": 3.26,
+      "message_risk": 3.26,
+      "full_risk": 3.34
+    }
+  ]
+}

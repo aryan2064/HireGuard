@@ -1,0 +1,59 @@
+.printReport {
+  display: none;
+}
+@media print {
+  body:has(.printReport),
+  .desk:has(.printReport) {
+    color-scheme: light;
+    background: white;
+    color: black;
+    min-height: 0;
+  }
+  body:has(.printReport) .mast,
+  .desk main:has(.printReport) > :not(.printReport) {
+    display: none;
+  }
+  .desk main:has(.printReport) {
+    width: 100%;
+    padding: 0;
+    max-width: none;
+  }
+  .desk .printReport {
+    display: block;
+    font:
+      11pt/1.45 Arial,
+      sans-serif;
+    color: #111;
+  }
+  .printReport h1,
+  .printReport h2,
+  .printReport h3 {
+    break-after: avoid;
+    letter-spacing: normal;
+  }
+  .desk .printReport h1 {
+    font-size: 23pt;
+  }
+  .desk .printReport h2 {
+    display: block;
+    font-size: 15pt;
+    border-bottom: 1px solid #777;
+    margin: 16pt 0 6pt;
+  }
+  .desk .printReport h3 {
+    font-size: 12pt;
+  }
+  .desk .printReport p {
+    color: #111;
+    font-size: 11pt;
+  }
+  .desk .printReport blockquote {
+    background: white;
+    border-color: #444;
+    padding: 0 12pt;
+    margin: 5pt 0;
+  }
+  .printReport section {
+    break-inside: avoid;
+  }
+}

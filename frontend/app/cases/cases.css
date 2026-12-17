@@ -1,0 +1,160 @@
+.cases .newCase {
+  background: var(--accent);
+  color: var(--bg);
+  padding: 13px 18px;
+  border-radius: 8px;
+}
+.cases .switches {
+  justify-content: flex-start;
+  margin: 24px 0 16px;
+}
+.cases button {
+  background: transparent;
+  color: var(--muted);
+  padding: 10px;
+}
+.cases button[aria-pressed="true"],
+.cases button:hover {
+  background: var(--surface-2);
+  color: var(--accent);
+}
+.cases .distribution {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 22px;
+  align-items: center;
+}
+.distribution h2 {
+  margin: 6px 0;
+}
+.cases i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+.cases .High {
+  background: var(--alert);
+}
+.cases .Elevated {
+  background: #df7434;
+}
+.cases .Caution {
+  background: #d49b31;
+}
+.cases .Low {
+  background: var(--safe);
+}
+.cases .bar {
+  height: 8px;
+  background: var(--line);
+  overflow: hidden;
+  border-radius: 5px;
+  display: flex;
+  gap: 2px;
+  margin-bottom: 8px;
+}
+.bar i {
+  height: 100%;
+  width: 0;
+  border-radius: 0;
+}
+.cases .filters,
+.cases .pair,
+.caseRow {
+  display: grid;
+  gap: 14px;
+  align-items: center;
+  grid-template-columns: 2fr 1fr 1fr;
+}
+.filters label {
+  display: flex;
+  align-items: center;
+  position: relative;
+  margin: 0;
+}
+.filters svg {
+  position: absolute;
+  left: 12px;
+  color: var(--dim);
+}
+.desk .filters input {
+  padding-left: 40px;
+}
+.cases .pair {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+}
+.pair h2 {
+  margin: 18px 0;
+}
+.caseRow {
+  grid-template-columns: 25px minmax(0, 1fr) 180px 165px;
+  padding: 17px 0;
+  border-top: 1px solid var(--line);
+}
+.caseRow i {
+  margin-right: 8px;
+}
+.caseRow input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--accent);
+}
+.caseRow span {
+  font-size: 14px;
+}
+.caseRow .row {
+  justify-content: flex-end;
+}
+@media (max-width: 800px) {
+  .cases .filters,
+  .cases .distribution {
+    grid-template-columns: 1fr;
+  }
+  .caseRow {
+    grid-template-columns: 25px minmax(0, 1fr);
+    gap: 7px;
+  }
+  .caseRow span,
+  .caseRow .row {
+    grid-column: 2;
+    justify-content: start;
+  }
+  .cases .pair {
+    gap: 6px;
+  }
+  .cases .pair .sheet {
+    padding: 10px;
+    font-size: 13px;
+  }
+  .pair blockquote {
+    padding: 6px;
+  }
+  .pair h2 {
+    font-size: 16px;
+  }
+}
+.cases .filters {
+  grid-template-columns: minmax(190px, 1.6fr) repeat(4, minmax(0, 1fr));
+}
+.cases .filters > * {
+  min-width: 0;
+}
+@media (max-width: 1040px) {
+  .cases .filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .cases .filters label {
+    grid-column: 1/-1;
+  }
+}
+@media (max-width: 480px) {
+  .cases .filters {
+    gap: 8px;
+  }
+  .cases .filters select {
+    font-size: 13px;
+    padding: 11px 5px;
+  }
+}

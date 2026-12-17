@@ -1,0 +1,67 @@
+{
+  "excluded": {
+    "conflicts": 0,
+    "duplicates": 48,
+    "length": 571,
+    "reserved_similar": 30
+  },
+  "grouped_out_of_fold": {
+    "application_email": {
+      "flagged": {
+        "25": 14,
+        "50": 4,
+        "75": 3
+      },
+      "n": 461
+    },
+    "email_mentions_interview": {
+      "flagged": {
+        "25": 1,
+        "50": 0,
+        "75": 0
+      },
+      "n": 43
+    },
+    "india_ham": {
+      "flagged": {
+        "25": 141,
+        "50": 38,
+        "75": 15
+      },
+      "n": 942
+    },
+    "job_spam": {
+      "flagged": {
+        "25": 217,
+        "50": 212,
+        "75": 193
+      },
+      "n": 221
+    }
+  },
+  "groups": 1442,
+  "retained": {
+    "application_email": 461,
+    "india_ham": 942,
+    "india_spam": 6,
+    "ph_spam": 3,
+    "spamhunter_2018": 13,
+    "spamhunter_2019": 19,
+    "spamhunter_2020": 26,
+    "spamhunter_2021": 107,
+    "spamhunter_2022": 47
+  },
+  "sha256": {
+    "2018.zip": "dada4805b5941b23330ba5f93659024c02035c6d4f84f05327b1e9bb2e6918f8",
+    "2019.zip": "e7a59e920a825c92136b8ca02667b5a9346e236805c0c592679732767f84206d",
+    "2020.zip": "02d2210eee0407dfddac5fa2d9bff94649c9b6f0ede6e69c5f1fe2b68951da03",
+    "2021.zip": "14c21f4ce8bf1740293aca1304615ed3c41e8d646d690ed3322110a20038a6b0",
+    "2022.zip": "0b70b7dde6b5be1c10262727cdf6771ed1def7527c3aa7bcdbebe9337dbe6a33",
+    "in.zip": "fd30d5e135da4efe0d6433dec65fa5f4130d567e8ae7952afdee824dbadc69ec",
+    "mail.zip": "b6d147d5d77e4e7d8fb05588fdb07f9700bcdd4b5549f29b4544c296ddef9dd4",
+    "ph.zip": "5b56d22ed95599c41df85bd16739676c56310767facda1fb31ffbaac850c6c07"
+  },
+  "sklearn": "1.10.0",
+  "version": "recruiter-outreach-0.1",
+  "weights_sha256": "cf79b13718bf6f6b3f67c684379a890a7a1cb0fb86970813bcd27612bd811c92"
+}

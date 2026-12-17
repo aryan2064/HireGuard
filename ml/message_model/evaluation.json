@@ -1,0 +1,109 @@
+{
+  "cohorts": {
+    "afri_suspected": {
+      "flagged": {
+        "25": 16,
+        "50": 15,
+        "75": 11
+      },
+      "n": 19
+    },
+    "afri_verified": {
+      "flagged": {
+        "25": 2,
+        "50": 1,
+        "75": 1
+      },
+      "n": 2
+    },
+    "cata_harvesting": {
+      "flagged": {
+        "25": 7,
+        "50": 6,
+        "75": 5
+      },
+      "n": 7
+    },
+    "cata_legitimate": {
+      "flagged": {
+        "25": 1,
+        "50": 1,
+        "75": 1
+      },
+      "n": 5
+    },
+    "shield": {
+      "flagged": {
+        "25": 279,
+        "50": 230,
+        "75": 193
+      },
+      "n": 330
+    },
+    "shield_short": {
+      "flagged": {
+        "25": 179,
+        "50": 147,
+        "75": 118
+      },
+      "n": 213
+    },
+    "shield_templates": {
+      "flagged": {
+        "25": 278,
+        "50": 229,
+        "75": 192
+      },
+      "n": 327
+    },
+    "shield_test": {
+      "flagged": {
+        "25": 25,
+        "50": 17,
+        "75": 17
+      },
+      "n": 32
+    },
+    "shield_train": {
+      "flagged": {
+        "25": 223,
+        "50": 188,
+        "75": 160
+      },
+      "n": 261
+    },
+    "shield_val": {
+      "flagged": {
+        "25": 31,
+        "50": 25,
+        "75": 16
+      },
+      "n": 37
+    },
+    "synthetic_control": {
+      "flagged": {
+        "25": 3,
+        "50": 2,
+        "75": 2
+      },
+      "n": 5
+    },
+    "synthetic_warning": {
+      "flagged": {
+        "25": 7,
+        "50": 7,
+        "75": 7
+      },
+      "n": 7
+    }
+  },
+  "inputs": {
+    "afriscam.jsonl": "f6e82cf2485314acb7113cc07915ada69957b97c14d0d33cfd739abf805aead8",
+    "recruiter_v1.csv": "34ea3e462828d7603f4c66a565fb46230a9a1a870a9498014f137b8d9fc7aea6",
+    "shield_test.csv": "6cd0f4c8720e75f48ca3abbccd03237d33d9490665838c4dc8b6b81aafabd903",
+    "shield_train.csv": "d4e2600013d8d42539c31329484891d4c598fb4c5c2e648bfa7a7402d9240250",
+    "shield_val.csv": "87aa542c8bc1f487788c75821c18c2ca13c5751c5906e2891772d0d1b45c4af9"
+  },
+  "version": "recruiter-outreach-0.1",
+  "weights_sha256": "cf79b13718bf6f6b3f67c684379a890a7a1cb0fb86970813bcd27612bd811c92"
+}

@@ -1,0 +1,188 @@
+.network {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 286px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 60px;
+}
+.network .tools,
+.network .key,
+.network button,
+.network a,
+.network .key span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.network .tools {
+  grid-column: 1/-1;
+  padding: 16px 20px;
+  border-bottom: 1px solid var(--line);
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+.tools b {
+  margin-right: auto;
+  font-weight: 550;
+}
+.network button {
+  background: var(--surface-2);
+  color: var(--ink);
+  padding: 10px;
+  border: 1px solid var(--line);
+}
+.network button:hover,
+.network button[aria-pressed="true"] {
+  border-color: var(--accent-2);
+}
+.network button svg,
+.network a svg {
+  width: 17px;
+  height: 17px;
+}
+.plot {
+  min-width: 0;
+  background: var(--bg);
+  container-type: inline-size;
+}
+.viewport,
+.entries {
+  max-height: 500px;
+  overflow: auto;
+}
+.viewport {
+  background: radial-gradient(var(--line) 1px, transparent 1px) 0 0/18px 18px;
+}
+.viewport > div {
+  position: relative;
+}
+.lanes,
+.key {
+  padding: 16px 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+.lanes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  text-align: center;
+}
+.network .key {
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+  text-transform: capitalize;
+}
+.key i {
+  width: 9px;
+  height: 9px;
+  border-radius: 3px;
+}
+.network aside {
+  border-left: 1px solid var(--line);
+  padding: 20px;
+  overflow-wrap: anywhere;
+  max-height: 590px;
+  overflow: auto;
+}
+.network aside > .eyebrow {
+  text-transform: capitalize;
+  color: var(--accent-2);
+  margin: 0 0 20px;
+}
+.network aside > svg {
+  color: var(--accent-2);
+  margin-top: 12px;
+}
+.network h2 {
+  font-size: 20px;
+}
+.network aside p,
+.network a {
+  font-size: 14px;
+}
+.entries {
+  padding: 16px;
+}
+.network .entry {
+  display: block;
+  text-align: left;
+  width: 100%;
+  margin: 8px 0 14px;
+  overflow-wrap: anywhere;
+}
+.entry small {
+  text-transform: capitalize;
+  margin-bottom: 4px;
+}
+@container (max-width:520px) {
+  .viewport > div {
+    min-width: 510px;
+  }
+  .lanes {
+    display: none;
+  }
+}
+@media (max-width: 920px) {
+  .network {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .network aside {
+    border-left: none;
+    border-top: 1px solid var(--line);
+  }
+  .network aside > svg {
+    margin-top: 0;
+  }
+  .network .tools b {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+  .network .key {
+    gap: 12px;
+    font-size: 12px;
+  }
+}
+.graphFilters {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.3fr auto auto;
+  gap: 10px;
+  align-items: center;
+  margin: 24px 0 16px;
+}
+.graphFilters input,
+.graphFilters select {
+  min-width: 0;
+  width: 100%;
+  padding: 13px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink);
+  font: inherit;
+}
+.graphFilters label {
+  margin: 0;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 14px;
+}
+.graphFilters label input {
+  width: auto;
+  accent-color: var(--accent);
+}
+.graphFilters button {
+  background: var(--surface-2);
+  color: var(--ink);
+}
+@media (max-width: 920px) {
+  .graphFilters {
+    grid-template-columns: 1fr 1fr;
+  }
+  .graphFilters > input {
+    grid-column: 1/-1;
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "classifier": "tfidf-logistic-regression-calibrated-0.3",
+  "policy": "evidence-rules-0.4",
+  "artifact_sha256": "c04b3ba98e415ec42c6c0adfbe6778578e5cb9e8ad7508221e2c1a18dee5483d",
+  "development_sha256": "59253295129d8b6a27607f9904f7d4ddf4dbb0ee35e079c7eb51b58b5e62bf60",
+  "inputs": {
+    "shield_test.csv": "6cd0f4c8720e75f48ca3abbccd03237d33d9490665838c4dc8b6b81aafabd903",
+    "shield_val.csv": "87aa542c8bc1f487788c75821c18c2ca13c5751c5906e2891772d0d1b45c4af9",
+    "shield_train.csv": "d4e2600013d8d42539c31329484891d4c598fb4c5c2e648bfa7a7402d9240250",
+    "afriscam.jsonl": "f6e82cf2485314acb7113cc07915ada69957b97c14d0d33cfd739abf805aead8",
+    "recruiter_v1.csv": "34ea3e462828d7603f4c66a565fb46230a9a1a870a9498014f137b8d9fc7aea6"
+  },
+  "excluded": {},
+  "cohorts": {
+    "afri_suspected": {
+      "n": 19,
+      "channels": {
+        "public_screenshot_sms": 13,
+        "public_screenshot_email": 2,
+        "firsthand_sms": 1,
+        "firsthand_other": 3
+      },
+      "sources": {
+        "NG": 19
+      },
+      "findings": {
+        "urgency": 1
+      },
+      "no_findings": 18,
+      "classifier": {
+        "median": 4.78,
+        "flagged": {
+          "25": 1,
+          "50": 0,
+          "75": 0
+        }
+      },
+      "policy": {
+        "median": 4.78,
+        "flagged": {
+          "25": 1,
+          "50": 0,
+          "75": 0
+        }
+      }
+    },
+    "afri_verified": {
+      "n": 2,
+      "channels": {
+        "firsthand_whatsapp": 1,
+        "firsthand_sms": 1
+      },
+      "sources": {
+        "KE": 2
+      },
+      "findings": {},
+      "no_findings": 2,
+      "classifier": {
+        "median": 11.99,
+        "flagged": {
+          "25": 0,
+          "50": 0,
+          "75": 0
+        }
+      },
+      "policy": {
+        "median": 11.99,
+        "flagged": {
+          "25": 0,
+          "50": 0,
+          "75": 0
+        }
+      }
+    },
+    "cata_harvesting": {
+      "n": 7,
+      "channels": {
+        "email_or_linkedin": 7
+      },
+      "sources": {
+        "cata": 7
+      },
+      "findings": {
+        "urgency": 4,
+        "identity_request": 1,
+        "contact_channel": 1
+      },
+      "no_findings": 2,
+      "classifier": {
+        "median": 9.6,
+        "flagged": {
+          "25": 1,
+          "50": 1,
+          "75": 0
+        }
+      },
+      "policy": {
+        "median": 15,
+        "flagged": {
+          "25": 2,
+          "50": 2,
+          "75": 1
+        }
+      }
+    },
+    "cata_legitimate": {
+      "n": 5,
+      "channels": {
+        "email_or_linkedin": 5
+      },
+      "sources": {
+        "cata": 5
+      },
+      "findings": {},
+      "no_findings": 5,
+      "classifier": {
+        "median": 1.97,
+        "flagged": {
+          "25": 0,
+          "50": 0,
+          "75": 0
+        }
+      },
+      "policy": {
+        "median": 1.97,
+        "flagged": {
+          "25": 0,
+          "50": 0,
+          "75": 0
+        }
+      }
+    },
+    "shield": {
+      "n": 330,
+      "channels": {
+        "sms": 329,
+        "email": 1
+      },
+      "sources": {
+        "imc2025": 321,
+        "mishra_soni": 1,
+        "ncsu": 7,
+        "nazario": 1
+      },
+      "findings": {
+        "contact_channel": 39,
+        "urgency": 37,
+        "payment_language": 2,
+        "identity_request": 1,
+        "payment_request": 3,
+        "no_interview": 1
+      },
+      "no_findings": 259,
+      "classifier": {
+        "median": 9.855,
+        "flagged": {
+          "25": 71,
+          "50": 25,
+          "75": 4
+        }
+      },
+      "policy": {
+        "median": 10.545,
+        "flagged": {
+          "25": 76,
+          "50": 31,
+          "75": 7
+        }
+      }
+    },
+    "shield_imc": {
+      "n": 321,
+      "channels": {
+        "sms": 321
+      },
+      "sources": {
+        "imc2025": 321
+      },
+      "findings": {
+        "contact_channel": 39,
+        "urgency": 37,
+        "payment_language": 2,
+        "identity_request": 1,
+        "payment_request": 3,
+        "no_interview": 1
+      },
+      "no_findings": 250,
+      "classifier": {
+        "median": 9.92,
+        "flagged": {
+          "25": 70,
+          "50": 25,
+          "75": 4
+        }
+      },
+      "policy": {
+        "median": 10.61,
+        "flagged": {
+          "25": 75,
+          "50": 31,
+          "75": 7
+        }
+      }
+    },
+    "shield_masked": {
+      "n": 229,
+      "channels": {
+        "sms": 229
+      },
+      "sources": {
+        "imc2025": 227,
+        "mishra_soni": 1,
+        "ncsu": 1
+      },
+      "findings": {
+        "contact_channel": 34,
+        "urgency": 32,
+        "payment_language": 2,
+        "payment_request": 1,
+        "no_interview": 1
+      },
+      "no_findings": 170,
+      "classifier": {
+        "median": 11.28,
+        "flagged": {
+          "25": 56,
+          "50": 20,
+          "75": 3
+        }
+      },
+      "policy": {
+        "median": 11.94,
+        "flagged": {
+          "25": 59,
+          "50": 23,
+          "75": 4
+        }
+      }
+    },
+    "shield_short": {
+      "n": 213,
+      "channels": {
+        "sms": 213
+      },
+      "sources": {
+        "imc2025": 205,
+        "mishra_soni": 1,
+        "ncsu": 7
+      },
+      "findings": {
+        "contact_channel": 17,
+        "urgency": 27,
+        "payment_request": 1,
+        "no_interview": 1
+      },
+      "no_findings": 177,
+      "classifier": {
+        "median": 8.62,
+        "flagged": {
+          "25": 50,
+          "50": 21,
+          "75": 3
+        }
+      },
+      "policy": {
+        "median": 9.07,
+        "flagged": {
+          "25": 51,
+          "50": 22,
+          "75": 4
+        }
+      }
+    },
+    "shield_templates": {
+      "n": 327,
+      "channels": {
+        "sms": 326,
+        "email": 1
+      },
+      "sources": {
+        "imc2025": 318,
+        "mishra_soni": 1,
+        "ncsu": 7,
+        "nazario": 1
+      },
+      "findings": {
+        "contact_channel": 39,
+        "urgency": 36,
+        "payment_language": 2,
+        "identity_request": 1,
+        "payment_request": 3,
+        "no_interview": 1
+      },
+      "no_findings": 257,
+      "classifier": {
+        "median": 9.82,
+        "flagged": {
+          "25": 71,
+          "50": 25,
+          "75": 4
+        }
+      },
+      "policy": {
+        "median": 10.53,
+        "flagged": {
+          "25": 76,
+          "50": 31,
+          "75": 7
+        }
+      }
+    },
+    "shield_test": {
+      "n": 32,
+      "channels": {
+        "sms": 32
+      },
+      "sources": {
+        "imc2025": 31,
+        "mishra_soni": 1
+      },
+      "findings": {
+        "contact_channel": 3,
+        "urgency": 2,
+        "payment_language": 1
+      },
+      "no_findings": 26,
+      "classifier": {
+        "median": 6.225,
+        "flagged": {
+          "25": 4,
+          "50": 1,
+          "75": 1
+        }
+      },
+      "policy": {
+        "median": 6.675000000000001,
+        "flagged": {
+          "25": 5,
+          "50": 2,
+          "75": 1
+        }
+      }
+    },
+    "shield_train": {
+      "n": 261,
+      "channels": {
+        "sms": 260,
+        "email": 1
+      },
+      "sources": {
+        "imc2025": 254,
+        "ncsu": 6,
+        "nazario": 1
+      },
+      "findings": {
+        "urgency": 30,
+        "contact_channel": 31,
+        "payment_request": 3,
+        "no_interview": 1,
+        "payment_language": 1
+      },
+      "no_findings": 204,
+      "classifier": {
+        "median": 9.94,
+        "flagged": {
+          "25": 56,
+          "50": 21,
+          "75": 3
+        }
+      },
+      "policy": {
+        "median": 11.13,
+        "flagged": {
+          "25": 59,
+          "50": 25,
+          "75": 6
+        }
+      }
+    },
+    "shield_val": {
+      "n": 37,
+      "channels": {
+        "sms": 37
+      },
+      "sources": {
+        "imc2025": 36,
+        "ncsu": 1
+      },
+      "findings": {
+        "urgency": 5,
+        "identity_request": 1,
+        "contact_channel": 5
+      },
+      "no_findings": 29,
+      "classifier": {
+        "median": 10.12,
+        "flagged": {
+          "25": 11,
+          "50": 3,
+          "75": 0
+        }
+      },
+      "policy": {
+        "median": 10.12,
+        "flagged": {
+          "25": 12,
+          "50": 4,
+          "75": 0
+        }
+      }
+    }
+  }
+}
